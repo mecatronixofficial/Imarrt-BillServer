@@ -61,7 +61,7 @@ export class BusinessesService {
       await tx.businessMember.create({ data: { businessId: created.id, userId: actor.id } });
       return created;
     });
-
+    console.log("hh")
     await this.audit.log({
       businessId: business.id,
       userId: actor.id,
